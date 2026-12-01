@@ -1,9 +1,9 @@
 
 ### Hey, nice to see you! 👋
 
-I'm **Andrés Arias**, a 25-year-old self-taught software engineer and entrepreneur based in Amsterdam. I'm passionate about technology and building products.
+I'm **Andrés Arias**, a 25-year-old software engineer and entrepreneur based in Amsterdam. I'm passionate about technology and building products.
 
-Currently, I work as a Full Stack Engineer at [Mila Health](https://milahealth.co). I'm also the founder of [Animoo](https://animoo.ai) and [Pomuki](https://pomuki.com), where I lead 4-people small cross-functional team.
+Currently, I work as a Full Stack Engineer at [Mila Health](https://milahealth.co). I'm also the founder of [Animoo](https://animoo.ai) and [Pomuki](https://pomuki.com), where I lead a small 4 people cross-functional team.
 
 I spend most of my free time either building things or exploring new technologies. I also enjoy writing about what I learn along the way, all while pursuing a degree in Computer Science (with Artificial Intelligence) at [The Open University](https://open.ac.uk/) and publishing weekly posts on [my blog](https://abnerandres.com).
 
